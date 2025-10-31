@@ -1,1 +1,3 @@
 # CPU_MIPS
+
+This project implements a MIPS-compatible CPU that supports both **single-cycle** and **pipelined** architectures. In the single-cycle version, each instruction is executed completely within one clock cycle, covering all stages including fetch, decode, execute, memory access, and write-back. In the pipelined version, the CPU follows the standard five-stage pipeline (IF, ID, EX, MEM, WB) to improve instruction throughput and overall performance. Both designs share the same instruction set and use a fully combinational ALU. The project demonstrates the functional differences and performance trade-offs between single-cycle and pipelined processor architectures.
